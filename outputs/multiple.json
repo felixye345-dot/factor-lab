@@ -1,8 +1,35 @@
 {
-  "N_total": 186,
-  "S": 10,
-  "samples": 1841,
-  "paths": 252,
-  "PBO": 0.0,
-  "sigma_sr": 0.11874260133734915
+  "N_total": 147,
+  "mirror": {
+    "best": "mid_net_5 high",
+    "T": 1936,
+    "N": 294,
+    "validation_configs": 7,
+    "N_adjusted": 301,
+    "daily_sr": 0.17846380980347074,
+    "skew": 0.5821857423932807,
+    "raw_kurtosis": 54.18803826293764,
+    "sr_std": 0.08538220871103781,
+    "dsr": 0.004497390833265114,
+    "dsr_adjusted": 0.004188743411409956,
+    "S": 10,
+    "splits": 252,
+    "pbo": 0.04365079365079365
+  },
+  "long_excess": {
+    "best": "large_net_20 high",
+    "T": 1936,
+    "N": 294,
+    "validation_configs": 7,
+    "N_adjusted": 301,
+    "daily_sr": 0.14213699926063983,
+    "skew": 4.872960214898501,
+    "raw_kurtosis": 147.07888770403122,
+    "sr_std": 0.04963982704644376,
+    "dsr": 0.47804739013085096,
+    "dsr_adjusted": 0.4717498155911024,
+    "S": 10,
+    "splits": 252,
+    "pbo": 0.0
+  }
 }

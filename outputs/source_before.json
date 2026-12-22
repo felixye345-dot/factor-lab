@@ -1,5 +1,14 @@
 {
-  "files": 17446,
-  "bytes": 43907941512,
-  "metadata_sha256": "52b9d27daaa077a2f03ca550bdf57cfa3c8bf6da23d610f34dc8cf060faafd67"
+  "data-center": {
+    "path": "E:\\code\\量化\\data-center",
+    "files": 17446,
+    "bytes": 43907941512,
+    "metadata_sha256": "6b27b96e7fc622cb172d33370aef4dffe02757bcf7a1220d4c6d965a11161d0e"
+  },
+  "factor-lab": {
+    "path": "E:\\code\\量化\\factor-lab",
+    "files": 11701,
+    "bytes": 22236560491,
+    "metadata_sha256": "62674e57b43653f37368f1c28f69e8fa97ee62b10d36e48a259e59dc4a3eee0a"
+  }
 }
